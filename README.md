@@ -45,7 +45,7 @@ I build web products end to end — from the interface to the API, the database 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Beauty salon platform**](https://syltila.vercel.app) | Services showcase, online booking, course registration, admin dashboard, bookings sent to WhatsApp | Next.js · Supabase · n8n |
+| [**Beauty salon platform**](https://bigsoin.com) | A digital management and booking solution for beauty and hair salons |
 | [**E-Ravit**](https://e-ravit.vercel.app) | Online grocery store with ready-made supply packs, delivery and admin dashboard | Next.js · PostgreSQL |
 | [**Microfinance website**](https://ucec-mk.vercel.app) | Corporate website for a microfinance institution in Chad | Next.js · PostgreSQL |
 | [**Vizipay landing page**](https://vizipay-landing.vercel.app/fr) | Multilingual landing page for an app connecting brands and content creators | Next.js · i18n |
